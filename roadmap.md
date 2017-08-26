@@ -1,0 +1,38 @@
+# Opol Roadmap
+
+## Feature Set: npm Project Initialization
+
+At the end of this feature set, the opol `converge` command will be able to be
+invoked from the command line to a simple npm project using an `npm` stack,
+specifically a `package.json` file based on configuration in the opol project
+definition file. The npm stack will configure npm package meta information such
+as package name, author, description, version, etc., all based on information
+on the opol project definition file. Additionally, it will configure npm
+dependencies and devDependencies based on dependencies configured in the project
+definition, as well as merging in any additional npm-package config data specified
+in the project definition.
+
+### Iteration 1 - Project Setup
+
+Setup a basic/empty npm project, including transpilation, static analysis, and
+unit testing, etc., plus CI.
+
+#### Epic 1 - NPM Project Setup
+
+Items to include:
+*   package.json file with project meta
+*   gitignore
+*   npmignore
+*   editorconfig
+*   package.json linting
+*   javascript transpilation
+*   javascript static analysis
+*   javascript unit testing
+*   javascript mutation testing
+*   markdown linting
+
+#### Epic 2 - CI Setup
+
+*   Travis CI project configuration
+*   yaml linting for travis ci project config
+
