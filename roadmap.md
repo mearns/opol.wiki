@@ -1,6 +1,6 @@
 # Opol Roadmap
 
-## Feature Set: npm Project Initialization
+## Feature Set 1: npm Project Initialization
 
 At the end of this feature set, the opol `converge` command will be able to be
 invoked from the command line to a simple npm project using an `npm` stack,
