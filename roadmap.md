@@ -20,16 +20,17 @@ unit testing, etc., plus CI.
 #### Epic 1 - NPM Project Setup
 
 Items to include:
-*   package.json file with project meta
-*   gitignore
-*   npmignore
-*   editorconfig
-*   package.json linting
-*   javascript transpilation
-*   javascript static analysis
-*   javascript unit testing
-*   javascript mutation testing
-*   markdown linting
+*   package.json file with project meta - #1
+*   gitignore - #2
+*   npmignore - #7
+*   editorconfig - #3
+*   package.json linting - #4
+*   javascript transpilation - #5
+*   javascript static analysis - #9
+*   javascript unit testing - #8
+*   javascript unit testing code coverage - #10
+*   javascript mutation testing - #11
+*   markdown linting - #12
 
 #### Epic 2 - CI Setup
 
