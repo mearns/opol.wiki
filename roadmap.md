@@ -34,6 +34,7 @@ Items to include:
 
 #### Epic 2 - CI Setup
 
-*   Travis CI project configuration
-*   yaml linting for travis ci project config
+*   Travis CI project configuration - #25
+*   travis-ci badge in README - #28
+*   yaml linting for travis ci project config - #26
 
