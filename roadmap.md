@@ -38,3 +38,12 @@ Items to include:
 *   travis-ci badge in README - #28
 *   yaml linting for travis ci project config - #26
 
+### Iteration 2 - Minimal NPM Stack
+
+This iteration will provide a minimal running example that we can start writing feature tests against.
+At the end of this iteration, you should be able to run the `opol converge` command in a directory
+containing a basic `opol.def.js` file and get a `package.json` file generated with basic project
+meta data as specified in the opol.def.js.
+
+
+
